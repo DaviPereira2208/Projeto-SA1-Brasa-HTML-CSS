@@ -257,3 +257,274 @@
     font-weight: bold;
     margin: 0;
 }
+
+.beneficios {
+    width: 100%;
+    min-height: 65px;
+    background-color: var(--color-barbecue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 15px 30px;
+}
+
+.beneficio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.beneficio img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.beneficio {
+    color: #FFF8EF;
+    font-size: 11px;
+}
+
+.mais-pedidos {
+    width: 100%;
+    background-color: #FFF8EF;
+    padding: 65px 7%;
+    color: #181818;
+}
+
+.cabecalho-pedidos {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.subtitulo-pedidos {
+    color: var(--color-primary);
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.cabecalho-pedidos h2 {
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.cabecalho-pedidos p {
+    color: #888888;
+    font-size: 13px;
+}
+
+.cabecalho-pedidos a {
+    color: var(--color-primary);
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.produto {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.imagem-produto {
+    width: 100%;
+    height: 170px;
+    position: relative;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.etiqueta {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+
+    padding: 6px 10px;
+    border-radius: 15px;
+
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.informacoes-produto {
+    padding: 15px;
+}
+
+.nome-preco {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.nome-preco h3 {
+    font-size: 14px;
+}
+
+.nome-preco span {
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.informacoes-produto p {
+    color: #888888;
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.informacoes-produto button {
+    width: 100%;
+    background-color: #181818;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 20px;
+
+    padding: 10px;
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+.promocao {
+    width: 100%;
+    min-height: 150px;
+
+    background-color: var(--color-primary);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 35px 7%;
+    gap: 30px;
+}
+
+.conteudo-promocao span {
+    color: #FFE0D5;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.conteudo-promocao h2 {
+    color: #FFFFFF;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.conteudo-promocao p {
+    color: #FFE0D5;
+    font-size: 11px;
+}
+
+.botao-promocao {
+    background-color: #11100F;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 13px 22px;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.rodape {
+    width: 100%;
+    min-height: 65px;
+    background-color: #11100F;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 12px 5%;
+}
+
+.logo-rodape {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+
+.logo-rodape img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    margin-right:3px;
+    transform: translateY(-1px);
+}
+
+.logo-rodape h2 {
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.logo-rodape h2 span {
+    color: var(--color-primary);
+}
+
+.frase-rodape {
+    color: #999999;
+    font-size: 10px;
+    text-align: center;
+}
+
+.rodape-final {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.redes-instagram {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.redes-instagram img {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+}
+
+.redes-facebook {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.redes-facebook img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+}
+
+.direitos {
+    color: #999999;
+    font-size: 9px;
+    white-space: nowrap;
+}
