@@ -82,8 +82,6 @@
     object-fit: contain;
 }
 
-/* INÍCIO */
-
 .inicio {
     width: 100%;
     min-height: 550px;
@@ -97,14 +95,10 @@
     gap: 40px;
 }
 
-/* LADO ESQUERDO */
-
 .conteudo-inicio {
     flex: 1;
     max-width: 480px;
 }
-
-/* FRASE DE DESTAQUE */
 
 .frase-destaque {
     display: inline-block;
@@ -119,8 +113,6 @@
 
     margin-bottom: 22px;
 }
-
-/* TÍTULO */
 
 .conteudo-inicio h2 {
     color: #FFFFFF;
